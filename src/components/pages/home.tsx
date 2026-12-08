@@ -36,7 +36,7 @@ const Home = () => (
       </div>
       <div className="mx-auto mt-[72px] flex w-[min(1120px,calc(100%-40px))] items-end gap-14 border-t border-line pt-[72px] max-[560px]:flex-wrap max-[560px]:gap-x-9 max-[560px]:gap-y-6 max-[560px]:pt-11">
         {[
-          ["9+", "years building"],
+          ["10+", "years building"],
           ["13+", "products shipped"],
           ["03", "core disciplines"],
         ].map(([value, label]) => (
