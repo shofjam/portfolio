@@ -11,7 +11,7 @@ const Home = () => (
             I build digital products that feel <em className="not-italic text-accent">clear</em>, capable, and human.
           </h1>
           <p className="my-8 max-w-[520px] text-[1.06rem] leading-7 text-muted">
-            I&apos;m Ahmad Shofhal Jamil — a full-stack developer with 9 years of experience turning complex systems into dependable experiences for real people.
+            I&apos;m Ahmad Shofhal Jamil — a full-stack developer with 10 years of experience turning complex systems into dependable experiences for real people.
           </p>
           <div className="flex flex-wrap items-center gap-3">
             <Link className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-accent px-[18px] text-sm font-extrabold text-ink transition-colors hover:bg-paper focus-visible:bg-paper" href="/work">

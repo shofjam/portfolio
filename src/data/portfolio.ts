@@ -6,6 +6,7 @@ export type Project = {
   stack: string[];
   category: string;
   accent: string;
+  images: string[];
 };
 
 export type Experience = {
@@ -23,6 +24,10 @@ export type Skill = {
   group: string;
 };
 
+// Serving from GitHub Pages with `basePath: "/portfolio"`, so screenshots resolve
+// from /portfolio/img/portfolios/... The first image is used as the card cover.
+const portfolioImage = (file: string) => `/portfolio/img/portfolios/${file}`;
+
 export const projects: Project[] = [
   {
     title: "Menumiz",
@@ -33,6 +38,23 @@ export const projects: Project[] = [
     stack: ["Solid.js", "TypeScript", "Tailwind", "Kobalte", "Storybook", "Playwright", ".NET Core", "SQL Server"],
     category: "Web application",
     accent: "sunset",
+    images: [],
+  },
+  {
+    title: "Makasir",
+    company: "Makasir",
+    year: "2025",
+    summary:
+      "A POS grocery management system for managing orders, inventory, invoices, and day-to-day operations across a distributed transport network.",
+    stack: ["Blazor", "MudBlazor", "EF Core", ".NET Core", "SQL Server"],
+    category: "Web application",
+    accent: "sunset",
+    images: [
+      portfolioImage("Makasir-Dashboard.png"),
+      portfolioImage("Makasir-Cashier.png"),
+      portfolioImage("Makasir-Stock.png"),
+      portfolioImage("Makasir-Dashboard-Light.png"),
+    ],
   },
   {
     title: "Planally",
@@ -43,6 +65,7 @@ export const projects: Project[] = [
     stack: ["Angular", "TypeScript", "PrimeNG", "Storybook", "Playwright", ".NET Core", "SQL Server"],
     category: "Web application",
     accent: "blue",
+    images: [],
   },
   {
     title: "Global Logistics Platform",
@@ -53,6 +76,11 @@ export const projects: Project[] = [
     stack: ["Blazor", "Fluent UI", "DevExpress", "PostgreSQL"],
     category: "Product engineering",
     accent: "sunset",
+    images: [
+      portfolioImage("TMS-Blazor-2.png"),
+      portfolioImage("TMS-Blazor-1.png"),
+      portfolioImage("TMS-Blazor-3.png"),
+    ],
   },
   {
     title: "Recipe Management Platform",
@@ -63,6 +91,17 @@ export const projects: Project[] = [
     stack: [".NET Core", "RabbitMQ", "Dapper", "SQL Server"],
     category: "Microservices",
     accent: "mint",
+    images: [
+      portfolioImage("EBR-Kalbe-Dashboard1.png"),
+      portfolioImage("EBR-Kalbe-Tables.png"),
+      portfolioImage("EBR-Kalbe-Dynamic-Approvals.png"),
+      portfolioImage("EBR-Kalbe-ExportToExcel.png"),
+      portfolioImage("EBR-Kalbe-Master-Shift.png"),
+      portfolioImage("EBR-Kalbe-QRCode.png"),
+      portfolioImage("EBR-Kalbe-PrintReport.png"),
+      portfolioImage("EBR-Kalbe-Details.png"),
+      portfolioImage("EBR-Kalbe-Dashboard2.png"),
+    ],
   },
   {
     title: "Pertamina Partnership Suite",
@@ -73,6 +112,16 @@ export const projects: Project[] = [
     stack: [".NET Core", "Highcharts", "RabbitMQ", "SQL Server"],
     category: "Web application",
     accent: "violet",
+    images: [
+      portfolioImage("Pertamina-Dashboard.png"),
+      portfolioImage("Pertamina-Dashboard2.png"),
+      portfolioImage("Pertamina-LPG-User-Registration.png"),
+      portfolioImage("Pertamina-LPG-User-Registration2.png"),
+      portfolioImage("Pertamina-LPG-User-Verification.png"),
+      portfolioImage("LPG-Pertamina-1.png"),
+      portfolioImage("Pertamina-SPBU-Registration.png"),
+      portfolioImage("Pertamina-SPBU-User-Registration-Verification.png"),
+    ],
   },
   {
     title: "Vetting Operations Portal",
@@ -83,6 +132,12 @@ export const projects: Project[] = [
     stack: [".NET Core", "MVC", "Microservices", "GitLab"],
     category: "Operations",
     accent: "blue",
+    images: [
+      portfolioImage("Pertamina-Vetting-Home.png"),
+      portfolioImage("Pertamina-Vetting-Ship-Owner.png"),
+      portfolioImage("Pertamina-Vetting-User-Registration.png"),
+      portfolioImage("Pertamina-Vetting-User-Registration2.png"),
+    ],
   },
   {
     title: "Online Course Platform",
@@ -93,6 +148,11 @@ export const projects: Project[] = [
     stack: ["React", "JavaScript", "Bootstrap", "Material UI"],
     category: "Frontend",
     accent: "peach",
+    images: [
+      portfolioImage("Playbook-1.png"),
+      portfolioImage("Playbook-2.png"),
+      portfolioImage("Playbook-3.png"),
+    ],
   },
   {
     title: "Transport Management System",
@@ -103,6 +163,11 @@ export const projects: Project[] = [
     stack: ["ASP.NET", "jQuery", "PostgreSQL", "SQL Server"],
     category: "Legacy modernization",
     accent: "green",
+    images: [
+      portfolioImage("TMS-1.png"),
+      portfolioImage("TMS-2.png"),
+      portfolioImage("TMS-3.png"),
+    ],
   },
 ];
 

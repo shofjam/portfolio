@@ -18,7 +18,7 @@ const AboutMe = () => (
       <div>
         <p className="text-base font-extrabold uppercase tracking-[0.16em] text-accent">The short version</p>
         <h2 className="mt-3 max-w-[540px] font-display text-[clamp(2rem,4vw,3.6rem)] leading-none tracking-[-0.07em] text-paper">I make complex systems easier to trust.</h2>
-        <p className="mt-4 max-w-[560px] leading-7 text-muted">For the last nine years, I&apos;ve worked across .NET, React, Angular, Blazor, and microservices. That range taught me to zoom out for the architecture and zoom in for the interaction that makes a product feel right.</p>
+        <p className="mt-4 max-w-[560px] leading-7 text-muted">For the last ten years, I&apos;ve worked across .NET, React, Angular, Blazor, and microservices. That range taught me to zoom out for the architecture and zoom in for the interaction that makes a product feel right.</p>
         <p className="mt-4 max-w-[560px] leading-7 text-muted">I&apos;m at my best in teams that value calm communication, useful feedback, and shipping improvements one thoughtful decision at a time.</p>
         <div className="mt-7 flex flex-wrap items-center gap-3">
           <a className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-accent px-[18px] text-sm font-extrabold text-ink transition-colors hover:bg-paper" href="mailto:shoval.jamil@gmail.com?subject=Hello%20Shofhal">Email me <span aria-hidden="true">↗</span></a>
@@ -33,7 +33,7 @@ const AboutMe = () => (
           <p className="text-base font-extrabold uppercase tracking-[0.16em] text-accent">Experience</p>
           <h2 className="mt-3 max-w-[720px] font-display text-[clamp(2.3rem,6vw,4.7rem)] font-semibold leading-[0.98] tracking-[-0.07em] text-paper">The path so far.</h2>
         </div>
-        <p className="max-w-[360px] leading-7 text-muted">Nine years of making software more useful, resilient, and human.</p>
+        <p className="max-w-[360px] leading-7 text-muted">Ten years of making software more useful, resilient, and human.</p>
       </div>
       <div className="border-t border-line">
         {experiences.map((experience, index) => (
